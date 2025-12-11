@@ -1,4 +1,4 @@
-# Job Network
+# React Dev Project - Job Network
 
 A small React + Vite single-page application for browsing and managing job listings. This project is a study/exercise app that demonstrates React fundamentals, client-side routing, simple CRUD operations against a local JSON-backed API, and a clean component/layout structure.
 
